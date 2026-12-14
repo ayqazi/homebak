@@ -56,5 +56,6 @@
     "mermaidChart.preCommitSync.enabled": false,
     "mermaidChart.showGenerateDiagramCodeLens": false,
     "svelte.enable-ts-plugin": true,
-    "workbench.browser.openLocalhostLinks": false
+    "workbench.browser.openLocalhostLinks": false,
+    "editor.minimap.enabled": false
 }
