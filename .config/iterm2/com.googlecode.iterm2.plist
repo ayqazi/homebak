@@ -1371,6 +1371,29 @@
 			<false/>
 			<key>Sync Title</key>
 			<false/>
+			<key>Tab Content Layout</key>
+			<array>
+				<dict>
+					<key>id</key>
+					<string>builtin.title</string>
+					<key>size</key>
+					<string>small</string>
+				</dict>
+			</array>
+			<key>Tab Content Lines</key>
+			<dict>
+				<key>builtin.title</key>
+				<dict>
+					<key>bold</key>
+					<false/>
+					<key>html</key>
+					<true/>
+					<key>text</key>
+					<string>\(tab.title):&lt;i&gt;\(path)&lt;/i&gt;</string>
+					<key>truncation</key>
+					<string>middle</string>
+				</dict>
+			</dict>
 			<key>Tags</key>
 			<array/>
 			<key>Terminal Type</key>
